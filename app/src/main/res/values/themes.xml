@@ -1,0 +1,18 @@
+<resources>
+    <style name="Base.Theme.TrabalhoFinalProg" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/azul</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">@color/verde_escuro</item>
+        <item name="android:colorAccent">@color/azul</item>
+        <item name="android:statusBarColor">@color/verde_escuro</item>
+        <item name="android:navigationBarColor">@color/fundo</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+    <style name="TimePickerSpinnerDialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:timePickerMode">spinner</item>
+        <item name="android:colorAccent">@color/azul</item>
+    </style>
+    <style name="Theme.TrabalhoFinalProg" parent="Base.Theme.TrabalhoFinalProg" />
+</resources>
